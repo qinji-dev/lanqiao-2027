@@ -2,8 +2,11 @@
 using namespace std;
 
 int main() {
-    char c='a';
-    cout<<(int)c<<endl;       //  97
-    cout<<(char)(c-32)<<endl;   // A
+    int a,b,c;
+    cin>> a>> b>> c;
+    if(a>b)swap(a,b);
+    if(a>c)swap(a,c);
+    if(b>c)swap(b,c);
+    cout<<a<< " "<<b<< " "<<c<<endl;
     return 0;
 }
