@@ -8,3 +8,8 @@ a.exe
 .vscode/*.log
 Thumbs.db
 desktop.ini
+
+# 网络备用通道（本机专用，不需要共享）
+_ghproxy.py
+_proxy.out
+_proxy.err

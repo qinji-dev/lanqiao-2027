@@ -28,7 +28,7 @@ git add -A
 git diff --cached --quiet
 if errorlevel 1 goto docommit
 echo.
-echo   Nothing new to commit. Pushing existing commits...
+echo   Nothing new to commit.
 goto push
 
 :docommit
@@ -42,16 +42,43 @@ if errorlevel 1 goto end
 echo.
 echo   Pushing to GitHub...
 git push -u origin main
-if errorlevel 1 goto pushfail
+if not errorlevel 1 goto done
+
 echo.
-echo   Done. Your work is on GitHub.
+echo   Direct connection failed. Switching to local relay...
+call :relay
 goto end
 
-:pushfail
+:relay
+set "PY="
+if exist "D:\tools\pyenv\pyenv-win\versions\3.8.7\python3.exe" set "PY=D:\tools\pyenv\pyenv-win\versions\3.8.7\python3.exe"
+if not defined PY where python3 >nul 2>&1 && set "PY=python3"
+if not defined PY where python >nul 2>&1 && set "PY=python"
+if not defined PY goto norelay
+
+start "" /b "%PY%" "%~dp0_ghproxy.py" > "%TEMP%\ghrelay.log" 2>&1
+timeout /t 2 /nobreak >nul
+
+git -c http.proxy=http://127.0.0.1:8888 push -u origin main
+if errorlevel 1 goto relayfail
 echo.
-echo   Push failed.
-echo   - If a GitHub sign-in window appeared, log in, then run this file again.
-echo   - If the repo does not exist yet, follow the steps above to create it.
+echo   Done (via local relay). Your work is on GitHub.
+exit /b 0
+
+:norelay
+echo.
+echo   Could not find python, so the relay is unavailable.
+echo   Try again in a few minutes - the DNS issue is usually temporary.
+exit /b 1
+
+:relayfail
+echo.
+echo   Relay also failed. Check your network, then run this again.
+exit /b 1
+
+:done
+echo.
+echo   Done. Your work is on GitHub.
 
 :end
 echo.
