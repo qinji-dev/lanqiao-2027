@@ -13,3 +13,6 @@ desktop.ini
 _ghproxy.py
 _proxy.out
 _proxy.err
+
+# 本地草稿本，不纳入版本库
+w01_syntax/0.cpp
