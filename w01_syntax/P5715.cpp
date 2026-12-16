@@ -7,6 +7,6 @@ int main() {
     if(a>b)swap(a,b);
     if(a>c)swap(a,c);
     if(b>c)swap(b,c);
-    cout<<a<< " "<<b<< " "<<c<<endl;// cout << a << b 不会加空格，多个输出之间要自己写 " "。
+    cout<<a<< " "<<b<< " "<<c<<endl;// cout << a << b << c; 不会加空格，多个输出之间要自己写 " "。
     return 0;
 }
