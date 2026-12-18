@@ -5,10 +5,13 @@
       "name": "运行当前文件 (F5)",
       "type": "cppdbg",
       "request": "launch",
-      "program": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "program": "E:\\lanqiao2027-link\\${relativeFileDirname}\\${fileBasenameNoExtension}.exe",
       "args": [],
       "stopAtEntry": false,
-      "cwd": "${fileDirname}",
+      "cwd": "E:\\lanqiao2027-link\\${relativeFileDirname}",
+      "sourceFileMap": {
+        "E:\\lanqiao2027-link": "${workspaceFolder}"
+      },
       "environment": [],
       "console": "integratedTerminal",
       "externalConsole": false,

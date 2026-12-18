@@ -10,12 +10,12 @@
         "-O2",
         "-Wall",
         "-g",
-        "${file}",
+        "E:\\lanqiao2027-link\\${relativeFileDirname}\\${fileBasename}",
         "-o",
-        "${fileDirname}\\${fileBasenameNoExtension}.exe"
+        "E:\\lanqiao2027-link\\${relativeFileDirname}\\${fileBasenameNoExtension}.exe"
       ],
       "options": {
-        "cwd": "${fileDirname}"
+        "cwd": "E:\\lanqiao2027-link\\${relativeFileDirname}"
       },
       "group": {
         "kind": "build",
@@ -33,9 +33,9 @@
     {
       "label": "编译并运行",
       "type": "shell",
-      "command": "${fileDirname}\\${fileBasenameNoExtension}.exe",
+      "command": "E:\\lanqiao2027-link\\${relativeFileDirname}\\${fileBasenameNoExtension}.exe",
       "options": {
-        "cwd": "${fileDirname}"
+        "cwd": "E:\\lanqiao2027-link\\${relativeFileDirname}"
       },
       "dependsOn": "编译",
       "group": {

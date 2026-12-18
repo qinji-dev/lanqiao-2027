@@ -20,7 +20,7 @@
 - **F5** —— 编译 + 启动调试/运行，程序在下方终端等待输入。
 - **Ctrl+Shift+B** —— 只编译，检查语法和警告。
 
-C/C++ 扩展在重装后已补装，调试器路径已指向 `E:\Users\Desktop\Dev-Cpp\TDM-GCC-64\bin\gdb.exe`。第一次重启后请用 `hello.cpp` 试一次：
+C/C++ 扩展在重装后已补装，调试器路径已指向 `E:\Users\Desktop\Dev-Cpp\TDM-GCC-64\bin\gdb.exe`。随编译器安装的旧版 GDB 8.3.1 不能识别中文路径，所以配置改走纯英文目录联接 `E:\lanqiao2027-link`；它指向 `27蓝桥`，是同一个目录，不是副本，**不要删除**。2026-12-18 已在 `hello.cpp` 实测：按 F5，在下方终端输入：
 
 ```
 输入：3 5
@@ -28,6 +28,14 @@ C/C++ 扩展在重装后已补装，调试器路径已指向 `E:\Users\Desktop\D
 ```
 
 如果 F5 弹窗或启动失败，把原始报错告诉我；当天先用下面的 `run.bat`，不要因为工具问题停住刷题。
+
+如果以后 `E:\lanqiao2027-link` 丢了，在命令提示符执行一次（已存在时不要重复运行）：
+
+```bat
+mklink /J "E:\lanqiao2027-link" "E:\Users\Documents\deepseek-harness\default-workspace\27蓝桥"
+```
+
+然后重新打开 VS Code 的 `27蓝桥` 文件夹，再按 F5。
 
 ### 路线 B：`run.bat`（最稳，不依赖扩展）
 
@@ -81,7 +89,7 @@ Git 也已重新安装并加入用户 PATH（如果当前终端还找不到 `git
 | GitHub 远端 | `https://github.com/qinji-dev/lanqiao-2027`（分支 `main`） |
 
 - `template.cpp` 是每道题的开头模板。
-- `.vscode/` 里的编译器、调试器、终端 PATH 已全部从旧 D 盘地址改到新地址；`run.bat` 与 `push.bat` 都写了明确的工具路径，不依赖窗口是否刚重启。
+- `.vscode/` 里的编译器、调试器、终端 PATH 已全部从旧 D 盘地址改到新地址；编译和 F5 使用纯英文目录联接 `E:\lanqiao2027-link`（指向本工作区），以兼容旧版 GDB。`run.bat` 与 `push.bat` 都写了明确的工具路径，不依赖窗口是否刚重启。
 - 旧的 `_ghproxy.py` 是重装前的备用网络转发脚本，现已不用（新系统没有安装 Python）；`push.bat` 直接调用 Git，当前网络已实测推送成功。
 
 > 两条注意：
