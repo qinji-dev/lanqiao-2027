@@ -4,7 +4,7 @@
     {
       "label": "编译",
       "type": "shell",
-      "command": "D:\\software\\devc++\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe",
+      "command": "E:\\Users\\Desktop\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe",
       "args": [
         "-std=c++17",
         "-O2",

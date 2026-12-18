@@ -1,6 +1,6 @@
 @echo off
 setlocal
-set "GXX=D:\software\devc++\Dev-Cpp\TDM-GCC-64\bin\g++.exe"
+set "GXX=E:\Users\Desktop\Dev-Cpp\TDM-GCC-64\bin\g++.exe"
 set "SRC=%~1"
 if "%SRC%"=="" goto usage
 if not exist "%SRC%" goto notfound

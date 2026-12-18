@@ -10,7 +10,7 @@
   "files.autoSave": "afterDelay",
   "files.autoSaveDelay": 1000,
 
-  "C_Cpp.default.compilerPath": "D:\\software\\devc++\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe",
+  "C_Cpp.default.compilerPath": "E:\\Users\\Desktop\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe",
   "C_Cpp.default.cppStandard": "c++17",
   "C_Cpp.default.cStandard": "c11",
   "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
@@ -19,7 +19,7 @@
 
   "terminal.integrated.defaultProfile.windows": "Command Prompt",
   "terminal.integrated.env.windows": {
-    "PATH": "${env:PATH};D:\\software\\devc++\\Dev-Cpp\\TDM-GCC-64\\bin"
+    "PATH": "${env:PATH};E:\\Users\\Desktop\\Dev-Cpp\\TDM-GCC-64\\bin;C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Git\\cmd"
   },
 
   "workbench.startupEditor": "none"
