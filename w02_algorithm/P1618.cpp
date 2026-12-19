@@ -35,7 +35,10 @@ int main() {
 
     int A, B, C, x, y, z;
     cin >> A >> B >> C;
-
+    if(A==0){
+        cout<<"No!!!\n";
+        return 0;
+    }
     bool found = false;// 标记是否找到符合条件的解
 
     for (x = 100; x <= 999; x++) {
