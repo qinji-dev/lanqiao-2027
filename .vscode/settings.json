@@ -7,6 +7,14 @@
   "editor.minimap.enabled": false,
   "editor.renderWhitespace": "none",
   "editor.suggestSelection": "first",
+  "editor.tabCompletion": "on",
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": true,
+    "strings": true
+  },
+  "editor.wordBasedSuggestions": "allDocuments",
   "files.autoSave": "afterDelay",
   "files.autoSaveDelay": 1000,
 
